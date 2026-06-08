@@ -70,7 +70,7 @@ MedXPlus has invested heavily in compliance infrastructure:
 
 | Country | Target Launch | New Users (Projected Year 1) | Regulatory Status |
 |---------|---------------|------------------------------|-------------------|
-| **South Africa** | March 2026 | 500,000 | POPIA active; S.A National AI Policy Framework exists (April 2024) |
+| **South Africa** | May 2026 | 500,000 | POPIA active; S.A National AI Policy Framework exists (April 2024) |
 | **Nigeria** | September 2026 | 750,000 | NDPA active (2023); AI legislation pending (Nigerian Digital Economy Bill, Digital Sovereignty Bill) |
 
 **Total new users:** ~1.25 million
